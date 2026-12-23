@@ -1,0 +1,13 @@
+# Strictly release-only shell repo: never commit source code, keys, or personal data
+*.exe
+*.apk
+*.idsig
+*.jks
+*.keystore
+*.db
+*.conf
+*.bak
+purebox-data.json
+cache.db
+.env
+*.local
